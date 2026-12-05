@@ -1,6 +1,6 @@
 # Borealis
 
-Klien musik web gratis dan sumber terbuka (lisensi MIT). Satu berkas, tanpa build, tanpa pelacak.
+Klien musik web gratis dan sumber terbuka. Satu berkas, tanpa build, tanpa pelacak.
 
 ## Cara pakai
 1. Unggah `index.html` ke hosting statis apa pun (GitHub Pages, Cloudflare Pages, Netlify), atau jalankan lokal: `python3 -m http.server`.
