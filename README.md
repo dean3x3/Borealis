@@ -27,6 +27,9 @@ Lalu buka `http://localhost:8000`. Borealis mendeteksinya otomatis dan tidak lag
 - Pemutaran: pemutar resmi YouTube (IFrame API), atau audio langsung via Piped (opsional).
 - Data (lagu disukai, pengaturan) tersimpan di localStorage perangkat Anda.
 
+## Screenshot
+![Beranda](screenshot/Screenshot_2026-12-06-15-16-23-805_com.brave.browser.jpg)
+
 ## Catatan
 Mode pemutar resmi mengikuti ketentuan YouTube, termasuk iklan yang mungkin ditampilkan YouTube. Mode aliran audio tidak memakai pemutar YouTube; periksa ketentuan layanan dan hukum setempat sebelum memakainya.
 
