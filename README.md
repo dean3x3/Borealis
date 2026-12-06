@@ -36,4 +36,4 @@ Lalu buka `http://localhost:8000`. Borealis mendeteksinya otomatis dan tidak lag
 Mode pemutar resmi mengikuti ketentuan YouTube, termasuk iklan yang mungkin ditampilkan YouTube. Mode aliran audio tidak memakai pemutar YouTube; periksa ketentuan layanan dan hukum setempat sebelum memakainya.
 
 ## Rencana lanjutan
-Antrean yang bisa diurutkan ulang, playlist kustom, pencarian album dan artis, PWA offline, lirik. 
+Antrean yang bisa diurutkan ulang, playlist kustom, pencarian album dan artis, PWA offline, ~lirik~. 
