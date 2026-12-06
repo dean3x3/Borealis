@@ -30,6 +30,7 @@ Lalu buka `http://localhost:8000`. Borealis mendeteksinya otomatis dan tidak lag
 ## Screenshot
 ![Beranda](screenshot/Screenshot_2026-12-06-15-16-23-805_com.brave.browser.jpg)
 ![Player](screenshot/Screenshot_2026-12-06-15-17-36-583_com.brave.browser.jpg)
+![Lirik](screenshot/Screenshot_2026-12-06-15-17-41-221_com.brave.browser.jpg)
 
 ## Catatan
 Mode pemutar resmi mengikuti ketentuan YouTube, termasuk iklan yang mungkin ditampilkan YouTube. Mode aliran audio tidak memakai pemutar YouTube; periksa ketentuan layanan dan hukum setempat sebelum memakainya.
