@@ -1,3 +1,2 @@
 yt-dlp==2026.11.23
-flask
-gunicorn 
+python
